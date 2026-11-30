@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F5EE;
+  --color-beige: #EFE8DC;
+  --color-sage: #87947A;
+  --color-deep-green: #344B38;
+  --color-muted-gold: #B89A62;
+  --color-dark-brown: #49392E;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F8F5EE;
+    color: #49392E;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  /* Accessible focus ring matching the botanical palette */
+  :focus-visible {
+    outline: 2px solid #344B38;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle natural linen paper texture overlay */
+.botanical-paper-texture {
+  background-image: radial-gradient(rgba(73, 57, 46, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
