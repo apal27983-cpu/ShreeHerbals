@@ -26,9 +26,13 @@ export default function HomePage() {
       const id = hash.replace("#", "");
       const target = document.getElementById(id);
       if (target) {
+        const isProductCard = id.startsWith("product-card-");
         setTimeout(() => {
-          target.scrollIntoView({ behavior: "smooth" });
-        }, 60);
+          target.scrollIntoView({
+            behavior: isProductCard ? "instant" : "smooth",
+            block: isProductCard ? "center" : "start",
+          });
+        }, 40);
       }
     } else {
       window.scrollTo({ top: 0, behavior: "instant" });

@@ -94,7 +94,7 @@ export default function ProductDetailPage() {
         {/* Breadcrumb / Back Navigation */}
         <nav aria-label="Breadcrumb" className="mb-4">
           <Link
-            to="/#products"
+            to={`/#product-card-${product.id}`}
             className="inline-flex items-center gap-2 text-sm font-medium text-[#344B38] transition-colors hover:text-[#B89A62]"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
