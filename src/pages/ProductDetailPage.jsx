@@ -9,6 +9,7 @@ import {
   AlertCircle,
   Phone,
   Mail,
+  Users,
 } from "lucide-react";
 import { getProductById, products } from "../data/products";
 import { BRAND } from "../data/brand";
@@ -72,8 +73,15 @@ export default function ProductDetailPage() {
   }));
 
   const activeSlot = gallerySlots[selectedIndex] || gallerySlots[0];
-  const hasIngredients =
+  const hasIngredientsList =
     Array.isArray(product.ingredients) && product.ingredients.length > 0;
+  const hasIngredientsText =
+    typeof product.ingredientsDescription === "string" &&
+    product.ingredientsDescription.trim().length > 0;
+  const hasIngredients = hasIngredientsList || hasIngredientsText;
+  const hasSuitableFor =
+    typeof product.suitableFor === "string" &&
+    product.suitableFor.trim().length > 0;
   const hasFeatures =
     Array.isArray(product.features) && product.features.length > 0;
   const hasHowToUse =
@@ -168,6 +176,12 @@ export default function ProductDetailPage() {
               {product.name}
             </h1>
 
+            {product.tagline && (
+              <p className="mt-2 font-serif italic text-xl sm:text-2xl text-[#87947A]">
+                “{product.tagline}”
+              </p>
+            )}
+
             <p className="mt-4 text-base leading-relaxed text-[#49392E]/85 sm:text-lg">
               {product.description || product.shortDescription}
             </p>
@@ -190,16 +204,46 @@ export default function ProductDetailPage() {
                       Ingredients
                     </h2>
                   </div>
-                  <ul className="mt-3 flex flex-wrap gap-2">
-                    {product.ingredients.map((item, idx) => (
-                      <li
-                        key={idx}
-                        className="rounded-full border border-[#49392E]/15 bg-[#F8F5EE] px-3.5 py-1 text-sm text-[#49392E]"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
+                  {hasIngredientsText && (
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#49392E]/90">
+                      {product.ingredientsDescription}
+                    </p>
+                  )}
+                  {hasIngredientsList && (
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {product.ingredients.map((item, idx) => (
+                        <li
+                          key={idx}
+                          className="rounded-full border border-[#49392E]/15 bg-[#F8F5EE] px-3.5 py-1 text-sm text-[#49392E]"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              )}
+
+              {hasSuitableFor && (
+                <section
+                  aria-labelledby="suitable-for-heading"
+                  className="rounded-2xl border border-[#49392E]/10 bg-[#EFE8DC]/50 p-5"
+                >
+                  <div className="flex items-center gap-2.5 text-[#344B38]">
+                    <Users
+                      className="h-5 w-5 text-[#87947A]"
+                      aria-hidden="true"
+                    />
+                    <h2
+                      id="suitable-for-heading"
+                      className="font-serif text-2xl font-semibold"
+                    >
+                      Suitable For
+                    </h2>
+                  </div>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#49392E]/90">
+                    {product.suitableFor}
+                  </p>
                 </section>
               )}
 

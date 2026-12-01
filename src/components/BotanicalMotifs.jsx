@@ -1,5 +1,5 @@
 /**
- * Delicate inline SVG botanical motifs & dividers matching Shree Herbals palette.
+ * Delicate inline SVG botanical motifs & dividers matching Shri Herbals palette.
  */
 export function BotanicalSprig({ className = "w-8 h-8 text-[#87947A]" }) {
   return (

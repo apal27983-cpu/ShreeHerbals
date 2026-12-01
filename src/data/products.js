@@ -1,9 +1,9 @@
 /**
- * Centralized Product Catalogue for Shree Herbals.
+ * Centralized Product Catalogue for Shri Herbals.
  *
  * HOW TO MANAGE PRODUCTS:
- * - Edit any existing product object below to update its name, description,
- *   category, images, ingredients, features, howToUse, or precautions.
+ * - Edit any existing product object below to update its name, tagline, description,
+ *   category, images, ingredients, suitableFor, features, howToUse, or precautions.
  * - Add a new product by copying one of the blocks below, giving it a unique `id`,
  *   and placing its photos in `public/images/product-<id>/`.
  * - Remove a product by deleting its object from the `products` array.
@@ -15,10 +15,11 @@ export const products = [
   {
     id: 1,
     name: "Ojas – A Herbal Body Elixir (After Bath Oil)",
+    tagline: "",
     shortDescription:
       "A rich nourishing body oil for soft, supple and moisturized skin (100 ml).",
     description:
-      "Ojas – A Herbal Body Elixir (After Bath Oil) by Shree Herbals is a rich nourishing body oil crafted for soft, supple and moisturized skin. Net Vol.: 100 ml.",
+      "Ojas – A Herbal Body Elixir (After Bath Oil) by Shri Herbals is a rich nourishing body oil crafted for soft, supple and moisturized skin. Net Vol.: 100 ml.",
     category: "Bath & Body Care",
     images: [
       "/images/product-1/image-1.jpg",
@@ -37,6 +38,8 @@ export const products = [
       "Rose Petals Powder",
       "Rosemary Leaves",
     ],
+    ingredientsDescription: "",
+    suitableFor: "",
     features: [
       "Nourish • Moisturize • Glow",
       "Deep Nourishment",
@@ -50,10 +53,11 @@ export const products = [
   {
     id: 2,
     name: "Kesh Tailam (Hair Oil)",
+    tagline: "Stronger Roots, Healthier Hair",
     shortDescription:
-      "Handmade herbal hair oil (केश तैलम्) lovingly crafted by Shree Herbals.",
+      "Helps with dryness and frizziness and also reduces hair fall. A non-sticky hair oil that maintains natural shine.",
     description:
-      "Kesh Tailam (केश तैलम् / Hair Oil) is a handmade herbal hair oil thoughtfully prepared in small batches by Shree Herbals.",
+      "Helps with dryness and frizziness and also reduces hair fall. It is a non-sticky hair oil that maintains natural shine.",
     category: "Hair Care",
     images: [
       "/images/product-2/image-1.jpg",
@@ -62,6 +66,9 @@ export const products = [
       "/images/product-2/image-4.jpg",
     ],
     ingredients: [],
+    ingredientsDescription:
+      "A blend of carrier and essential oils like coconut, almond, olive, jojoba and mustard oils, along with handpicked and home-dried herbs and leaves like curry leaves, mehendi leaves, rosemary leaves and many more.",
+    suitableFor: "",
     features: ["Handmade Herbal Hair Oil"],
     howToUse: "",
     precautions: "",
@@ -69,10 +76,11 @@ export const products = [
   {
     id: 3,
     name: "Nabhi Tailam (Navel Oil)",
+    tagline: "A Gentle Natural Blend for Your Inner Balance.",
     shortDescription:
-      "Traditional handmade herbal navel oil (नाभि तैलम्) by Shree Herbals. Unisex product.",
+      "Supports overall body well-being. Traditionally used for gut-related issues. May help with joint stiffness and pain.",
     description:
-      "Nabhi Tailam (नाभि तैलम् / Navel Oil) is a handmade unisex herbal formulation by Shree Herbals for morning and evening topical navel massage.",
+      "Supports overall body well-being. Traditionally used for gut-related issues. May help with joint stiffness and pain.",
     category: "Traditional Wellness",
     images: [
       "/images/product-3/image-1.jpg",
@@ -81,6 +89,9 @@ export const products = [
       "/images/product-3/image-4.jpg",
     ],
     ingredients: [],
+    ingredientsDescription:
+      "Coconut oil, almond oil, mustard oil, lemongrass oil, ajwain and many more Ayurvedic herbs.",
+    suitableFor: "",
     features: ["Unisex Product", "Traditional Herbal Formulation"],
     howToUse:
       "Apply 4 drops in the navel morning and evening (4 बूंदे नाभि में सुबह/शाम). Massage clockwise on stomach.",
@@ -89,10 +100,11 @@ export const products = [
   {
     id: 4,
     name: "Mukh Tailam (Face Oil)",
+    tagline: "Healthy Skin, Naturally You.",
     shortDescription:
-      "Handmade herbal facial oil (मुख तैलम्) crafted for evening skincare by Shree Herbals.",
+      "Gives a natural glow without looking oily or sticky. Nourishes deeply, suits even oily skin, and evens out patchy skin tone.",
     description:
-      "Mukh Tailam (मुख तैलम् / Face Oil) is a handmade botanical facial oil prepared in small batches by Shree Herbals for a gentle bedtime skincare ritual.",
+      "It gives a natural glow to the skin without looking oily or sticky. Nourishes deeply with herbal ingredients. This is an oil that suits even oily skin. It also enhances skin texture and evens out patchy skin tone.",
     category: "Facial Skincare",
     images: [
       "/images/product-4/image-1.jpg",
@@ -101,6 +113,9 @@ export const products = [
       "/images/product-4/image-4.jpg",
     ],
     ingredients: [],
+    ingredientsDescription:
+      "A lovely blend of carrier and essential oils that suit all skin types, along with home-dried rose petals powder and many more skin-friendly herbs.",
+    suitableFor: "",
     features: ["Handmade Herbal Face Oil"],
     howToUse: "Apply a few drops before bed.",
     precautions: "",
@@ -108,10 +123,11 @@ export const products = [
   {
     id: 5,
     name: "Nikhar Ubtan (Herbal Face Pack)",
+    tagline: "Naturally Beautiful Skin, The Herbal Way.",
     shortDescription:
-      "Handmade herbal face pack ubtan (निखार उबटन) by Shree Herbals. Unisex product.",
+      "Helps in removing tan and brightens the skin. Helps with acne-prone and pigmented skin.",
     description:
-      "Nikhar Ubtan (निखार उबटन / Herbal Face Pack) is a traditional handmade unisex herbal face pack by Shree Herbals, suited for both dry and oily skin routines.",
+      "Helps in removing tan and brightens the skin. Helps with acne-prone and pigmented skin.",
     category: "Herbal Face Pack",
     images: [
       "/images/product-5/image-1.jpg",
@@ -120,6 +136,9 @@ export const products = [
       "/images/product-5/image-4.jpg",
     ],
     ingredients: [],
+    ingredientsDescription:
+      "Multani Mitti Powder, Sandalwood Powder, Licorice Powder, Rose Petals Powder, Rosemary Leaves Powder and many more herbs.",
+    suitableFor: "All skin types",
     features: ["Unisex Product", "Suitable for Dry & Oily Skin"],
     howToUse:
       "For Dry Skin: mix with Milk. For Oily Skin: mix with Rose Water.",

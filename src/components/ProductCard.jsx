@@ -144,7 +144,7 @@ export default function ProductCard({ product }) {
       >
         <ProductImage
           src={primaryImage}
-          alt={`${product.name} — handmade herbal product by Shree Herbals`}
+          alt={`${product.name} — handmade herbal product by Shri Herbals`}
           productName={product.name}
           slotLabel={product.category || "Photo Coming Soon"}
           className="h-full w-full"
@@ -180,8 +180,14 @@ export default function ProductCard({ product }) {
           </Link>
         </h3>
 
+        {product.tagline && (
+          <p className="relative mt-1 font-serif italic text-[0.98rem] text-[#87947A]">
+            {product.tagline}
+          </p>
+        )}
+
         <p className="relative mt-2.5 flex-1 text-sm leading-relaxed text-[#49392E]/85 line-clamp-3">
-          {product.shortDescription}
+          {product.description || product.shortDescription}
         </p>
 
         <div className={`relative mt-6 pt-4 border-t ${theme.divider}`}>

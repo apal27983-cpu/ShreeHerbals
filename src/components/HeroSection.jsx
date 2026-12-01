@@ -15,7 +15,7 @@ export default function HeroSection() {
       id="home"
       className="relative overflow-hidden bg-[#F8F5EE] botanical-paper-texture"
     >
-      {/* Seamless soft-transparency background using the real 5-product Shree Herbals photo */}
+      {/* Seamless soft-transparency background using the real 5-product Shri Herbals photo */}
       <div
         className="pointer-events-none absolute inset-y-0 right-0 flex w-full justify-end overflow-hidden"
         aria-hidden="true"
@@ -23,7 +23,7 @@ export default function HeroSection() {
         <div className="relative h-full w-full md:w-auto md:aspect-square">
           <img
             src="/images/about-craft.jpg"
-            alt="Shree Herbals five handmade herbal products — Ojas After Bath Oil, Kesh Tailam Hair Oil, Nabhi Tailam, Mukh Tailam Face Oil, and Nikhar Ubtan Face Pack"
+            alt="Shri Herbals five handmade herbal products — Ojas After Bath Oil, Kesh Tailam Hair Oil, Nabhi Tailam, Mukh Tailam Face Oil, and Nikhar Ubtan Face Pack"
             className="h-full w-full object-cover md:object-contain object-center opacity-55"
             loading="eager"
             decoding="async"
@@ -41,7 +41,7 @@ export default function HeroSection() {
 
       <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
         <div className="max-w-xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#B89A62]/40 bg-[#F8F5EE]/95 px-3.5 py-1.5 text-[11px] sm:text-xs font-medium uppercase tracking-[0.12em] sm:tracking-[0.2em] text-[#344B38] shadow-2xs">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#B89A62]/40 bg-[#F8F5EE]/95 px-3.5 py-1.5 text-[11px] sm:text-xs font-medium tracking-[0.04em] sm:tracking-[0.08em] text-[#344B38] shadow-2xs">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#B89A62]" aria-hidden="true" />
             <span>{BRAND.tagline}</span>
           </div>

@@ -68,7 +68,7 @@ export default function BrandLogo({
       )}
 
       {(imgFailed || showWordmarkWithImage) && (
-        <span className="flex flex-col leading-tight">
+        <span className="flex flex-col leading-tight min-w-0">
           <span
             className={`font-serif text-lg sm:text-2xl font-semibold tracking-wide ${
               isFooter ? "text-[#F8F5EE]" : "text-[#344B38]"
@@ -77,11 +77,11 @@ export default function BrandLogo({
             {BRAND.name}
           </span>
           <span
-            className={`text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.22em] ${
+            className={`text-[10px] sm:text-[11px] font-medium tracking-[0.02em] leading-snug ${
               isFooter ? "text-[#B89A62]" : "text-[#87947A]"
             }`}
           >
-            Handmade Botanicals
+            {BRAND.tagline}
           </span>
         </span>
       )}

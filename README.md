@@ -1,4 +1,4 @@
-# Shree Herbals — Product Catalogue Website
+# Shri Herbals — Product Catalogue Website
 
 **Tagline:** *Naturally Handmade, Thoughtfully Crafted.*  
 **Founder:** Ranu Garg

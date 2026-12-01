@@ -16,7 +16,7 @@ export default function AboutSection() {
               <div className="relative overflow-hidden rounded-2xl bg-[#EFE8DC] shadow-sm">
                 <img
                   src="/images/about-craft.jpg"
-                  alt="Shree Herbals handmade botanical collection featuring Ojas After Bath Oil, Nabhi Tailam, Mukh Tailam, Kesh Tailam, and Nikhar Ubtan"
+                  alt="Shri Herbals handmade botanical collection featuring Ojas After Bath Oil, Nabhi Tailam, Mukh Tailam, Kesh Tailam, and Nikhar Ubtan"
                   loading="lazy"
                   decoding="async"
                   className="aspect-square w-full object-cover object-center"
@@ -58,7 +58,7 @@ export default function AboutSection() {
               <p>
                 Guided by our philosophy —{" "}
                 <em className="font-serif text-lg text-[#344B38]">
-                  “{BRAND.tagline}”
+                  “{BRAND.philosophyTagline}”
                 </em>{" "}
                 — every formulation is prepared with sincere attention to detail,
                 respecting traditional botanical wisdom and gentle everyday care.

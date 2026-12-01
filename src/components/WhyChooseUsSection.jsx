@@ -37,7 +37,7 @@ export default function WhyChooseUsSection() {
             Our Promise
           </p>
           <h2 className="mt-3 font-serif text-3xl font-semibold text-[#344B38] sm:text-4xl lg:text-[2.65rem]">
-            Why Choose Shree Herbals
+            Why Choose Shri Herbals
           </h2>
           <BotanicalDivider className="my-4" />
           <p className="text-base leading-relaxed text-[#49392E]/80">

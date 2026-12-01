@@ -1,5 +1,5 @@
 import { useLocation, useNavigate } from "react-router-dom";
-import { Phone, Mail, Instagram } from "lucide-react";
+import { Phone, Mail, Instagram, MapPin } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 import { BRAND } from "../data/brand";
 
@@ -34,8 +34,9 @@ export default function Footer() {
           <div className="md:col-span-5">
             <BrandLogo variant="footer" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#F8F5EE]/80">
-              {BRAND.tagline} Thoughtfully prepared handmade herbal products by{" "}
-              {BRAND.owner}, inspired by nature and created with personal care.
+              {BRAND.philosophyTagline} Thoughtfully prepared handmade herbal
+              products by {BRAND.owner}, inspired by nature and created with
+              personal care.
             </p>
           </div>
 
@@ -99,6 +100,10 @@ export default function Footer() {
                   <Instagram className="h-4 w-4 text-[#B89A62]" aria-hidden="true" />
                   <span>Instagram ({BRAND.instagramHandle})</span>
                 </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <MapPin className="h-4 w-4 shrink-0 text-[#B89A62]" aria-hidden="true" />
+                <span>{BRAND.location}</span>
               </li>
             </ul>
           </div>
