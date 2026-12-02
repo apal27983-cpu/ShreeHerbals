@@ -2,8 +2,8 @@
  * Centralized Product Catalogue for Shri Herbals.
  *
  * HOW TO MANAGE PRODUCTS:
- * - Edit any existing product object below to update its name, tagline, description,
- *   category, images, ingredients, suitableFor, features, howToUse, or precautions.
+ * - Edit any existing product object below to update its name, tagline, price, quantity,
+ *   description, category, images, ingredients, suitableFor, features, howToUse, or precautions.
  * - Add a new product by copying one of the blocks below, giving it a unique `id`,
  *   and placing its photos in `public/images/product-<id>/`.
  * - Remove a product by deleting its object from the `products` array.
@@ -16,6 +16,8 @@ export const products = [
     id: 1,
     name: "Ojas – A Herbal Body Elixir (After Bath Oil)",
     tagline: "",
+    price: 215,
+    quantity: "100 ml",
     shortDescription:
       "A rich nourishing body oil for soft, supple and moisturized skin (100 ml).",
     description:
@@ -54,6 +56,8 @@ export const products = [
     id: 2,
     name: "Kesh Tailam (Hair Oil)",
     tagline: "Stronger Roots, Healthier Hair",
+    price: 280,
+    quantity: "100 ml",
     shortDescription:
       "Helps with dryness and frizziness and also reduces hair fall. A non-sticky hair oil that maintains natural shine.",
     description:
@@ -77,6 +81,8 @@ export const products = [
     id: 3,
     name: "Nabhi Tailam (Navel Oil)",
     tagline: "A Gentle Natural Blend for Your Inner Balance.",
+    price: 290,
+    quantity: "100 ml",
     shortDescription:
       "Supports overall body well-being. Traditionally used for gut-related issues. May help with joint stiffness and pain.",
     description:
@@ -101,6 +107,8 @@ export const products = [
     id: 4,
     name: "Mukh Tailam (Face Oil)",
     tagline: "Healthy Skin, Naturally You.",
+    price: 105,
+    quantity: "5 ml",
     shortDescription:
       "Gives a natural glow without looking oily or sticky. Nourishes deeply, suits even oily skin, and evens out patchy skin tone.",
     description:
@@ -124,6 +132,8 @@ export const products = [
     id: 5,
     name: "Nikhar Ubtan (Herbal Face Pack)",
     tagline: "Naturally Beautiful Skin, The Herbal Way.",
+    price: 125,
+    quantity: "50 gm",
     shortDescription:
       "Helps in removing tan and brightens the skin. Helps with acne-prone and pigmented skin.",
     description:

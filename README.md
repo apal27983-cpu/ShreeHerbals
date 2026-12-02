@@ -104,13 +104,31 @@ Open **`src/data/products.js`**:
 
 ---
 
-## 5. Updating Contact Details
+## 5. Updating Gifting Photos & Showcase Video (`/gifting`)
 
-All brand contact information (phone, email, Instagram, tagline) is stored in **`src/data/brand.js`**. Editing it there updates the header, contact section, product enquiry box, and footer everywhere at once.
+All Wedding Return Favours, Corporate Gifting, Customised Gift Hampers, and gallery items are managed in **`src/data/gifting.js`**, with separate media folders:
+
+- **Gifting Photographs:** Place your photographs inside `public/gifting/images/`:
+  - `wedding-favour-1.jpg`
+  - `wedding-favour-2.jpg`
+  - `corporate-gift-1.jpg`
+  - `corporate-gift-2.jpg`
+  - `custom-hamper-1.jpg`
+  - Optional video thumbnail poster: `video-poster.jpg`
+- **Gifting Showcase Video (20–25 sec MP4):** Place your original video at:
+  - `public/gifting/video/gifting-showcase.mp4`
+
+Until a photo or video file is added, the website automatically renders clean botanical placeholders with zero broken links.
 
 ---
 
-## 6. Deploying to Vercel or Netlify
+## 6. Updating Contact Details
+
+All brand contact information (phone, email, Instagram, tagline) is stored in **`src/data/brand.js`**. Editing it there updates the header, contact section, product enquiry box, gifting CTA, and footer everywhere at once.
+
+---
+
+## 7. Deploying to Vercel or Netlify
 
 Both `vercel.json` and `public/_redirects` are already included so direct links like `/product/1` work properly after deployment.
 

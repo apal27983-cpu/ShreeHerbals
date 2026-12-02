@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 import { BRAND } from "../data/brand";
 
@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { label: "Home", sectionId: "home" },
   { label: "About", sectionId: "about" },
   { label: "Products", sectionId: "products" },
+  { label: "Gifting", to: "/gifting" },
   { label: "Why Choose Us", sectionId: "why-choose-us" },
   { label: "Contact", sectionId: "contact" },
 ];
@@ -42,24 +43,32 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop navigation */}
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-5 xl:gap-7">
-          {NAV_LINKS.map((link) => (
-            <button
-              key={link.sectionId}
-              type="button"
-              onClick={() => handleSectionNav(link.sectionId)}
-              className="cursor-pointer text-sm font-medium tracking-wide text-[#49392E]/85 transition-colors hover:text-[#344B38] relative py-1 after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-[#B89A62] after:transition-all hover:after:w-full"
-            >
-              {link.label}
-            </button>
-          ))}
-          <a
-            href={BRAND.phoneHref}
-            className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#344B38]/25 bg-[#EFE8DC]/70 px-4 py-2 text-xs font-medium uppercase tracking-wider text-[#344B38] transition-colors hover:bg-[#344B38] hover:text-[#F8F5EE]"
-          >
-            <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{BRAND.phoneDisplay}</span>
-          </a>
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6 xl:gap-7">
+          {NAV_LINKS.map((link) =>
+            link.to ? (
+              <Link
+                key={link.to}
+                to={link.to}
+                onClick={() => setMobileOpen(false)}
+                className={`whitespace-nowrap text-sm font-medium tracking-wide transition-colors relative py-1 after:absolute after:bottom-0 after:left-0 after:h-px after:bg-[#B89A62] after:transition-all ${
+                  location.pathname === link.to
+                    ? "text-[#344B38] after:w-full"
+                    : "text-[#49392E]/85 hover:text-[#344B38] after:w-0 hover:after:w-full"
+                }`}
+              >
+                {link.label}
+              </Link>
+            ) : (
+              <button
+                key={link.sectionId}
+                type="button"
+                onClick={() => handleSectionNav(link.sectionId)}
+                className="cursor-pointer whitespace-nowrap text-sm font-medium tracking-wide text-[#49392E]/85 transition-colors hover:text-[#344B38] relative py-1 after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-[#B89A62] after:transition-all hover:after:w-full"
+              >
+                {link.label}
+              </button>
+            )
+          )}
         </nav>
 
         {/* Mobile menu toggle */}
@@ -88,26 +97,31 @@ export default function Navbar() {
         >
           <ul className="flex flex-col gap-1">
             {NAV_LINKS.map((link) => (
-              <li key={link.sectionId}>
-                <button
-                  type="button"
-                  onClick={() => handleSectionNav(link.sectionId)}
-                  className="w-full rounded-lg px-3 py-2.5 text-left text-base font-medium text-[#49392E] transition-colors hover:bg-[#EFE8DC] hover:text-[#344B38]"
-                >
-                  {link.label}
-                </button>
+              <li key={link.to || link.sectionId}>
+                {link.to ? (
+                  <Link
+                    to={link.to}
+                    onClick={() => setMobileOpen(false)}
+                    className={`block w-full rounded-lg px-3 py-2.5 text-left text-base font-medium transition-colors hover:bg-[#EFE8DC] hover:text-[#344B38] ${
+                      location.pathname === link.to
+                        ? "bg-[#EFE8DC]/70 text-[#344B38]"
+                        : "text-[#49392E]"
+                    }`}
+                  >
+                    {link.label}
+                  </Link>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => handleSectionNav(link.sectionId)}
+                    className="w-full rounded-lg px-3 py-2.5 text-left text-base font-medium text-[#49392E] transition-colors hover:bg-[#EFE8DC] hover:text-[#344B38]"
+                  >
+                    {link.label}
+                  </button>
+                )}
               </li>
             ))}
           </ul>
-          <div className="mt-3 border-t border-[#49392E]/10 pt-3">
-            <a
-              href={BRAND.phoneHref}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-[#344B38] px-4 py-2.5 text-sm font-medium text-[#F8F5EE] transition-colors hover:bg-[#49392E]"
-            >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span>Call {BRAND.phoneDisplay}</span>
-            </a>
-          </div>
         </nav>
       )}
     </header>

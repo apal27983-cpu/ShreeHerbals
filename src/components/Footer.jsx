@@ -1,4 +1,4 @@
-import { useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Phone, Mail, Instagram, MapPin } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 import { BRAND } from "../data/brand";
@@ -7,6 +7,7 @@ const FOOTER_LINKS = [
   { label: "Home", sectionId: "home" },
   { label: "About Us", sectionId: "about" },
   { label: "Our Products", sectionId: "products" },
+  { label: "Gifting", to: "/gifting" },
   { label: "Why Choose Us", sectionId: "why-choose-us" },
   { label: "Contact Us", sectionId: "contact" },
 ];
@@ -47,14 +48,23 @@ export default function Footer() {
             </h3>
             <ul className="mt-3 space-y-2.5 text-sm">
               {FOOTER_LINKS.map((item) => (
-                <li key={item.sectionId}>
-                  <button
-                    type="button"
-                    onClick={() => handleSectionClick(item.sectionId)}
-                    className="cursor-pointer text-[#F8F5EE]/80 transition-colors hover:text-[#F8F5EE]"
-                  >
-                    {item.label}
-                  </button>
+                <li key={item.to || item.sectionId}>
+                  {item.to ? (
+                    <Link
+                      to={item.to}
+                      className="text-[#F8F5EE]/80 transition-colors hover:text-[#F8F5EE]"
+                    >
+                      {item.label}
+                    </Link>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => handleSectionClick(item.sectionId)}
+                      className="cursor-pointer text-[#F8F5EE]/80 transition-colors hover:text-[#F8F5EE]"
+                    >
+                      {item.label}
+                    </button>
+                  )}
                 </li>
               ))}
             </ul>

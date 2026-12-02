@@ -182,6 +182,19 @@ export default function ProductDetailPage() {
               </p>
             )}
 
+            {product.price != null && (
+              <p className="mt-3 font-sans text-left">
+                <span className="text-xl sm:text-2xl font-semibold text-[#344B38]">
+                  ₹{product.price}
+                </span>
+                {product.quantity && (
+                  <span className="ml-1.5 text-sm sm:text-base font-normal text-[#49392E]/75">
+                    / {product.quantity}
+                  </span>
+                )}
+              </p>
+            )}
+
             <p className="mt-4 text-base leading-relaxed text-[#49392E]/85 sm:text-lg">
               {product.description || product.shortDescription}
             </p>
@@ -392,6 +405,18 @@ export default function ProductDetailPage() {
                     <h3 className="font-serif text-xl font-semibold text-[#344B38] group-hover:text-[#B89A62]">
                       {item.name}
                     </h3>
+                    {item.price != null && (
+                      <p className="mt-1 font-sans">
+                        <span className="text-sm font-semibold text-[#344B38]">
+                          ₹{item.price}
+                        </span>
+                        {item.quantity && (
+                          <span className="ml-1 text-xs font-normal text-[#49392E]/75">
+                            / {item.quantity}
+                          </span>
+                        )}
+                      </p>
+                    )}
                     <p className="mt-1 text-xs text-[#49392E]/75 line-clamp-2">
                       {item.shortDescription}
                     </p>

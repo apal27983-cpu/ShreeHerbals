@@ -64,9 +64,11 @@ export default function AboutSection() {
                 respecting traditional botanical wisdom and gentle everyday care.
               </p>
               <p>
-                Rather than mass production, we focus on thoughtful small batches
-                and personal connection with every person who brings{" "}
-                {BRAND.name} into their daily routine.
+                Whether it&apos;s a thoughtful gift for someone special or a
+                large-scale celebration, we bring the same care and attention to
+                every creation. From individual orders to customised wedding
+                return favours and corporate gifting, we&apos;re happy to craft
+                meaningful experiences tailored to your needs.
               </p>
             </div>
           </div>

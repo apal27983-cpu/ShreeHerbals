@@ -190,7 +190,20 @@ export default function ProductCard({ product }) {
           {product.description || product.shortDescription}
         </p>
 
-        <div className={`relative mt-6 pt-4 border-t ${theme.divider}`}>
+        {product.price != null && (
+          <p className="relative mt-4 font-sans text-left leading-none">
+            <span className="text-lg font-semibold text-[#344B38]">
+              ₹{product.price}
+            </span>
+            {product.quantity && (
+              <span className="ml-1 text-sm font-normal text-[#49392E]/75">
+                / {product.quantity}
+              </span>
+            )}
+          </p>
+        )}
+
+        <div className={`relative mt-4 pt-4 border-t ${theme.divider}`}>
           <Link
             to={`/product/${product.id}`}
             className={`inline-flex w-full items-center justify-center gap-2 rounded-full border bg-transparent px-5 py-2.5 text-sm font-medium transition-colors ${theme.button}`}

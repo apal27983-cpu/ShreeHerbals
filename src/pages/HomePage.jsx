@@ -5,6 +5,7 @@ import AboutSection from "../components/AboutSection";
 import ProductsSection from "../components/ProductsSection";
 import WhyChooseUsSection from "../components/WhyChooseUsSection";
 import ContactSection from "../components/ContactSection";
+import GiftingSectionTeaser from "../components/GiftingSectionTeaser";
 import { BRAND } from "../data/brand";
 
 export default function HomePage() {
@@ -44,6 +45,7 @@ export default function HomePage() {
       <HeroSection />
       <AboutSection />
       <ProductsSection />
+      <GiftingSectionTeaser />
       <WhyChooseUsSection />
       <ContactSection />
     </>
