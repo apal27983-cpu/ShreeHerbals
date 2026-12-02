@@ -35,9 +35,8 @@ export default function Footer() {
           <div className="md:col-span-5">
             <BrandLogo variant="footer" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#F8F5EE]/80">
-              {BRAND.philosophyTagline} Thoughtfully prepared handmade herbal
-              products by {BRAND.owner}, inspired by nature and created with
-              personal care.
+              {BRAND.philosophyTagline} Carefully prepared herbal products by{" "}
+              {BRAND.owner}, inspired by nature and created with personal care.
             </p>
           </div>
 
