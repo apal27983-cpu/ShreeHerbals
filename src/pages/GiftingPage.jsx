@@ -38,6 +38,12 @@ const CATEGORY_ICONS = {
   "custom-hampers": Gift,
 };
 
+const GIFTING_CARD_HOVER =
+  "group transition-[transform,box-shadow,border-color] duration-[450ms] ease-out hover:border-[#87947A]/45 hover:shadow-[0_16px_34px_-12px_rgba(52,75,56,0.24)] motion-safe:hover:-translate-y-[5px] motion-reduce:transition-none motion-reduce:transform-none";
+
+const GIFTING_IMG_HOVER =
+  "origin-center transition-transform duration-[450ms] ease-out motion-safe:group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:transform-none";
+
 export default function GiftingPage() {
   const galleryRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -91,8 +97,8 @@ export default function GiftingPage() {
         <BotanicalCornerCorner className="pointer-events-none absolute right-0 top-0 h-44 w-44 rotate-90 text-[#87947A]/20" />
         <BotanicalCornerCorner className="pointer-events-none absolute bottom-0 left-0 h-36 w-36 text-[#B89A62]/20" />
 
-        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-18 lg:px-8 lg:py-22">
-          <nav aria-label="Breadcrumb" className="mb-6">
+        <div className="relative mx-auto max-w-6xl px-4 pt-4 pb-12 sm:px-6 sm:pt-6 sm:pb-16 lg:px-8 lg:pt-6 lg:pb-18">
+          <nav aria-label="Breadcrumb" className="mb-4">
             <Link
               to="/"
               className="inline-flex items-center gap-2 text-sm font-medium text-[#344B38] transition-colors hover:text-[#B89A62]"
@@ -189,7 +195,7 @@ export default function GiftingPage() {
                 {WEDDING_FAVOURS.previewImages.map((img, index) => (
                   <div
                     key={img.src}
-                    className="overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#EFE8DC] shadow-xs"
+                    className={`overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#EFE8DC] shadow-xs ${GIFTING_CARD_HOVER}`}
                   >
                     <div className="aspect-square w-full overflow-hidden">
                       <GiftingPhoto
@@ -198,6 +204,7 @@ export default function GiftingPage() {
                         title={`Wedding Favour ${index + 1}`}
                         subtitle="Upload Original Photo"
                         className="h-full w-full"
+                        imgClassName={GIFTING_IMG_HOVER}
                       />
                     </div>
                   </div>
@@ -220,7 +227,7 @@ export default function GiftingPage() {
                 {CORPORATE_GIFTING.previewImages.map((img, index) => (
                   <div
                     key={img.src}
-                    className="overflow-hidden rounded-2xl border border-[#344B38]/15 bg-[#F8F5EE] shadow-sm"
+                    className={`overflow-hidden rounded-2xl border border-[#344B38]/15 bg-[#F8F5EE] shadow-sm ${GIFTING_CARD_HOVER}`}
                   >
                     <div className="aspect-square w-full overflow-hidden">
                       <GiftingPhoto
@@ -229,6 +236,7 @@ export default function GiftingPage() {
                         title={`Corporate Gift ${index + 1}`}
                         subtitle="Personalised Corporate Packaging"
                         className="h-full w-full"
+                        imgClassName={GIFTING_IMG_HOVER}
                       />
                     </div>
                   </div>
@@ -308,7 +316,9 @@ export default function GiftingPage() {
               </div>
 
               <div className="lg:col-span-5">
-                <div className="overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#EFE8DC] shadow-xs">
+                <div
+                  className={`overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#EFE8DC] shadow-xs ${GIFTING_CARD_HOVER}`}
+                >
                   <div className="aspect-square w-full overflow-hidden">
                     <GiftingPhoto
                       src={CUSTOM_HAMPERS.previewImage.src}
@@ -316,6 +326,7 @@ export default function GiftingPage() {
                       title="Your Gifts, Your Choice."
                       subtitle="Customised Gift Hamper Slot"
                       className="h-full w-full"
+                      imgClassName={GIFTING_IMG_HOVER}
                     />
                   </div>
                 </div>
@@ -360,12 +371,12 @@ export default function GiftingPage() {
             <div
               ref={galleryRef}
               onScroll={updateScrollButtons}
-              className="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              className="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             >
               {GIFTING_GALLERY.photos.map((photo) => (
                 <article
                   key={photo.id}
-                  className="flex w-[78%] shrink-0 flex-col overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#F8F5EE] text-left shadow-xs sm:w-[calc((100%-20px)/2)] lg:w-[calc((100%-60px)/4)]"
+                  className={`flex w-[78%] shrink-0 flex-col overflow-hidden rounded-2xl border border-[#49392E]/10 bg-[#F8F5EE] text-left shadow-xs sm:w-[calc((100%-20px)/2)] lg:w-[calc((100%-60px)/4)] ${GIFTING_CARD_HOVER}`}
                 >
                   <div className="aspect-square w-full overflow-hidden bg-[#EFE8DC]">
                     <GiftingPhoto
@@ -374,6 +385,7 @@ export default function GiftingPage() {
                       title={photo.title}
                       subtitle={photo.category}
                       className="h-full w-full"
+                      imgClassName={GIFTING_IMG_HOVER}
                     />
                   </div>
                   <div className="p-4">

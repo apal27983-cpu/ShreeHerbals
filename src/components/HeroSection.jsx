@@ -39,7 +39,7 @@ export default function HeroSection() {
       {/* Subtle botanical corner line art */}
       <BotanicalCornerCorner className="pointer-events-none absolute left-0 bottom-0 h-32 w-32 sm:h-44 sm:w-44 text-[#87947A]/25" />
 
-      <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
+      <div className="relative mx-auto max-w-6xl px-4 py-9 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="max-w-xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#B89A62]/40 bg-[#F8F5EE]/95 px-3.5 py-1.5 text-[11px] sm:text-xs font-medium tracking-[0.04em] sm:tracking-[0.08em] text-[#344B38] shadow-2xs">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#B89A62]" aria-hidden="true" />

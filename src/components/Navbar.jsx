@@ -31,7 +31,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#49392E]/10 bg-[#F8F5EE]/92 backdrop-blur-md">
+    <header className="relative z-50 shrink-0 border-b border-[#49392E]/10 bg-[#F8F5EE]">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <Link
           to="/"
